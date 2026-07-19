@@ -1,0 +1,6 @@
+{
+  "name": "FIFA 2026 Hub",
+  "description": "The future of football with AI-powered analytics, immersive AR stadium views, and exclusive fan challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
